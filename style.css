@@ -1,0 +1,79 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  font-family:Arial;
+  background:#f0faf8;
+}
+
+.app{
+  max-width:400px;
+  margin:auto;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+}
+
+.btn{
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  margin-top:10px;
+}
+
+.btn-primary{
+  background:#0F6E56;
+  color:white;
+}
+
+.btn-outline{
+  border:1px solid #0F6E56;
+  color:#0F6E56;
+  background:white;
+}
+
+.chip{
+  padding:8px 12px;
+  border-radius:20px;
+  background:#E1F5EE;
+  cursor:pointer;
+}
+
+.chip.on{
+  background:#0F6E56;
+  color:white;
+}
+
+.progress-wrap{
+  background:#ddd;
+  height:5px;
+  margin-bottom:10px;
+}
+
+.progress-bar{
+  height:5px;
+  background:#0F6E56;
+}
+
+.welcome-art{
+  text-align:center;
+}
+
+.pulse-circle{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  background:#E1F5EE;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:auto;
+}

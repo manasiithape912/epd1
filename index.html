@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarogya Click</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<div class="app">
+  <div id="stepLabel" class="step-label" style="display:none"></div>
+
+  <div class="progress-wrap" id="progressWrap" style="display:none">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="card" id="mainCard">
+
+    <!-- SCREEN 0 -->
+    <div id="s0">
+      <div class="welcome-art">
+        <div class="pulse-circle"><span class="heartbeat">&#10084;</span></div>
+        <h1>Aarogya Click</h1>
+        <p class="tagline">We listen to your pain, so doctors can heal better.</p>
+      </div>
+      <button class="btn btn-primary" onclick="go(1)">Get Started →</button>
+    </div>
+
+    <!-- SCREEN 1 -->
+    <div id="s1" style="display:none">
+      <h2>Select Language</h2>
+      <div class="chip-group">
+        <div class="chip on" onclick="setLang('en',this)">English</div>
+        <div class="chip" onclick="setLang('hi',this)">हिन्दी</div>
+      </div>
+      <button class="btn btn-primary" onclick="go(2)">Next →</button>
+    </div>
+
+    <!-- SCREEN 2 -->
+    <div id="s2" style="display:none">
+      <h2>Enter Your Name</h2>
+      <input type="text" id="inp-name" placeholder="Your name">
+      <button class="btn btn-primary" onclick="saveName()">Next →</button>
+    </div>
+
+    <!-- SCREEN 10 FINAL -->
+    <div id="s10" style="display:none">
+      <h2>Patient Report</h2>
+      <div id="report-box"></div>
+
+      <button onclick="downloadPDF()" class="btn btn-primary">Download PDF</button>
+      <button onclick="restart()" class="btn btn-outline">Restart</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
